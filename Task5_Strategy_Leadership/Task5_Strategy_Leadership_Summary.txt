@@ -1,0 +1,57 @@
+
+# Task 5: Strategy & Leadership - Summary
+
+## Q1: Handling Flaky Automation Tests
+
+### Key Actions:
+1. **Assess & Identify:** Audit flaky tests (>10% failure rate) and document impact.
+2. **Stabilization Sprint:** Disable top flaky tests; allocate 30-40% sprint capacity for fixes.
+3. **Root Cause Analysis:** Identify timing issues, environment instability, dependencies.
+4. **Fixes & Best Practices:**
+   - Use dynamic waits, retries, independent data.
+   - Improve logging and parallel test execution.
+5. **Process Improvements:**
+   - Definition of Done: 10 consecutive passes.
+   - Quarantine flaky tests after 3 intermittent failures.
+6. **Team Training:** Conduct sessions on reliable automation and design patterns.
+7. **Metrics:** Dashboard for flakiness rate, test duration, pass/fail trends.
+8. **Cultural Shift:** Treat test code as production code, ownership for each suite.
+9. **Stakeholder Communication:** Share data-driven impact and progress.
+
+### Outcomes:
+- Week 2–3: 50% reduction in time lost
+- Month 2: Flakiness <5%
+- Month 3: Normal/improved sprint velocity
+
+---
+
+## Q2: Critical Bugs Missed in QA
+
+### Immediate Response:
+1. Acknowledge issue, assess impact, coordinate hotfix with Dev team.
+2. Verify fixes, regression test, and communicate transparently with client.
+
+### Root Cause Analysis:
+- Conduct blameless post-mortem.
+- Identify coverage, environment, or requirement gaps.
+
+### Process Improvements:
+1. **Test Coverage:** Add missed scenarios; adopt risk-based testing.
+2. **Testing Process:** 
+   - Introduce exploratory testing (15–20%)
+   - Use production-like environments/data
+   - Implement stricter “Definition of Done”
+3. **Shift-Left Testing:** QA in requirement/design phase; BDD adoption.
+4. **Automation:** Critical path coverage, regression suite, CI smoke tests.
+
+### Long-term Quality Measures:
+1. **Metrics & Monitoring:** Track defect escape rate, coverage, test effectiveness.
+2. **Cultural Change:** Quality is everyone’s responsibility.
+3. **Collaboration:** “Three Amigos” (Dev, QA, Product), regular syncs.
+4. **Preventive Measures:** Beta testing, feature flags, monitoring, canary deploys.
+
+### Client Relationship:
+- Share RCA, preventive actions, and progress updates.
+- Conduct quality review meetings, earlier UAT involvement.
+
+**End Goal:** Build reliable automation, reduce production defects, and restore stakeholder trust.
